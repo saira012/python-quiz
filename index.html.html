@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Basics Quiz</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1,h2{
+    text-align:center;
+}
+
+.question{
+    margin-bottom:20px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#quizSection{
+    display:none;
+}
+
+#result{
+    display:none;
+}
+
+.correct{
+    color:green;
+    font-weight:bold;
+}
+
+.wrong{
+    color:red;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="startSection">
+    <h1>Python Basics Quiz</h1>
+
+    <label><b>Enter Your Name:</b></label><br><br>
+
+    <input type="text" id="studentName" style="width:100%;padding:10px;"><br><br>
+
+    <center>
+        <button onclick="startQuiz()">Start Quiz</button>
+    </center>
+</div>
+
+<div id="quizSection">
+
+<h2>Answer All Questions</h2>
+
+<form id="quizForm">
+
+<div class="question">
+<p><b>Q1. What is Python?</b></p>
+<input type="radio" name="q1" value="A"> Web Browser<br>
+<input type="radio" name="q1" value="B"> Programming Language<br>
+<input type="radio" name="q1" value="C"> Operating System<br>
+<input type="radio" name="q1" value="D"> Game
+</div>
+
+<div class="question">
+<p><b>Q2. Which function displays output?</b></p>
+<input type="radio" name="q2" value="A"> show()<br>
+<input type="radio" name="q2" value="B"> display()<br>
+<input type="radio" name="q2" value="C"> print()<br>
+<input type="radio" name="q2" value="D"> output()
+</div>
+
+<div class="question">
+<p><b>Q3. Which symbol is used for comments?</b></p>
+<input type="radio" name="q3" value="A"> //<br>
+<input type="radio" name="q3" value="B"> #<br>
+<input type="radio" name="q3" value="C"> %<br>
+<input type="radio" name="q3" value="D"> &
+</div>
+
+<div class="question">
+<p><b>Q4. What is a variable used for?</b></p>
+<input type="radio" name="q4" value="A"> Store data<br>
+<input type="radio" name="q4" value="B"> Close program<br>
+<input type="radio" name="q4" value="C"> Clear screen<br>
+<input type="radio" name="q4" value="D"> Delete file
+</div>
+
+<div class="question">
+<p><b>Q5. Valid variable name?</b></p>
+<input type="radio" name="q5" value="A"> 1name<br>
+<input type="radio" name="q5" value="B"> my-name<br>
+<input type="radio" name="q5" value="C"> my_name<br>
+<input type="radio" name="q5" value="D"> my name
+</div>
+
+<div class="question">
+<p><b>Q6. Which function takes user input?</b></p>
+<input type="radio" name="q6" value="A"> print()<br>
+<input type="radio" name="q6" value="B"> input()<br>
+<input type="radio" name="q6" value="C"> show()<br>
+<input type="radio" name="q6" value="D"> write()
+</div>
+
+<div class="question">
+<p><b>Q7. Output of 5 + 3 ?</b></p>
+<input type="radio" name="q7" value="A"> 53<br>
+<input type="radio" name="q7" value="B"> 8<br>
+<input type="radio" name="q7" value="C"> 15<br>
+<input type="radio" name="q7" value="D"> 2
+</div>
+
+<div class="question">
+<p><b>Q8. Strings are written inside?</b></p>
+<input type="radio" name="q8" value="A"> Quotes<br>
+<input type="radio" name="q8" value="B"> Brackets<br>
+<input type="radio" name="q8" value="C"> Braces<br>
+<input type="radio" name="q8" value="D"> Parentheses
+</div>
+
+<div class="question">
+<p><b>Q9. Which is a comparison operator?</b></p>
+<input type="radio" name="q9" value="A"> +<br>
+<input type="radio" name="q9" value="B"> -<br>
+<input type="radio" name="q9" value="C"> ==<br>
+<input type="radio" name="q9" value="D"> %
+</div>
+
+<div class="question">
+<p><b>Q10. What does if statement do?</b></p>
+<input type="radio" name="q10" value="A"> Loop<br>
+<input type="radio" name="q10" value="B"> Check condition<br>
+<input type="radio" name="q10" value="C"> Print<br>
+<input type="radio" name="q10" value="D"> Store value
+</div>
+
+<div class="question">
+<p><b>Q11. Purpose of loops?</b></p>
+<input type="radio" name="q11" value="A"> Stop program<br>
+<input type="radio" name="q11" value="B"> Repeat code<br>
+<input type="radio" name="q11" value="C"> Delete data<br>
+<input type="radio" name="q11" value="D"> Input data
+</div>
+
+<div class="question">
+<p><b>Q12. for loop is used for?</b></p>
+<input type="radio" name="q12" value="A"> Repetition<br>
+<input type="radio" name="q12" value="B"> Input<br>
+<input type="radio" name="q12" value="C"> Comment<br>
+<input type="radio" name="q12" value="D"> Variable
+</div>
+
+<div class="question">
+<p><b>Q13. int data type represents?</b></p>
+<input type="radio" name="q13" value="A"> Decimal<br>
+<input type="radio" name="q13" value="B"> Text<br>
+<input type="radio" name="q13" value="C"> Whole Numbers<br>
+<input type="radio" name="q13" value="D"> Boolean
+</div>
+
+<div class="question">
+<p><b>Q14. Which is a logical operator?</b></p>
+<input type="radio" name="q14" value="A"> and<br>
+<input type="radio" name="q14" value="B"> +<br>
+<input type="radio" name="q14" value="C"> =<br>
+<input type="radio" name="q14" value="D"> %
+</div>
+
+<div class="question">
+<p><b>Q15. Is Python case-sensitive?</b></p>
+<input type="radio" name="q15" value="A"> Yes<br>
+<input type="radio" name="q15" value="B"> No
+</div>
+
+<center>
+<button type="button" onclick="checkQuiz()">Submit Quiz</button>
+</center>
+
+</form>
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+const answers={
+q1:"B", q2:"C", q3:"B", q4:"A", q5:"C",
+q6:"B", q7:"B", q8:"A", q9:"C", q10:"B",
+q11:"B", q12:"A", q13:"C", q14:"A", q15:"A"
+};
+
+const explanations={
+q1:"Python is a programming language.",
+q2:"print() displays output.",
+q3:"# is used for comments.",
+q4:"Variables store data.",
+q5:"my_name is a valid variable name.",
+q6:"input() receives user input.",
+q7:"5 + 3 = 8.",
+q8:"Strings are written inside quotes.",
+q9:"== compares two values.",
+q10:"if checks a condition.",
+q11:"Loops repeat code.",
+q12:"for loop performs repetition.",
+q13:"int stores whole numbers.",
+q14:"and combines conditions.",
+q15:"Python is case-sensitive."
+};
+
+function startQuiz(){
+
+let name=document.getElementById("studentName").value.trim();
+
+if(name==""){
+alert("Please enter your name.");
+return;
+}
+
+document.getElementById("startSection").style.display="none";
+document.getElementById("quizSection").style.display="block";
+}
+
+function checkQuiz(){
+
+let score=0;
+let resultHTML="";
+
+for(let q in answers){
+
+let selected=document.querySelector(`input[name="${q}"]:checked`);
+
+if(selected){
+
+if(selected.value===answers[q]){
+score++;
+resultHTML+=`<p class="correct">${q.toUpperCase()} ✓ Correct</p>`;
+}
+else{
+resultHTML+=`<p class="wrong">${q.toUpperCase()} ✗ Wrong</p>`;
+}
+}
+else{
+resultHTML+=`<p class="wrong">${q.toUpperCase()} ✗ Not Attempted</p>`;
+}
+
+resultHTML+=`
+<p><b>Correct Answer:</b> ${answers[q]}</p>
+<p><b>Explanation:</b> ${explanations[q]}</p>
+<hr>`;
+}
+
+let percentage=(score/15)*100;
+
+let status=score>=8
+? "<span class='correct'>PASS</span>"
+: "<span class='wrong'>FAIL</span>";
+
+let student=document.getElementById("studentName").value;
+
+document.getElementById("quizSection").style.display="none";
+
+document.getElementById("result").style.display="block";
+document.getElementById("result").innerHTML=`
+<h2>Quiz Result</h2>
+<p><b>Student:</b> ${student}</p>
+<p><b>Score:</b> ${score} / 15</p>
+<p><b>Percentage:</b> ${percentage.toFixed(2)}%</p>
+<p><b>Status:</b> ${status}</p>
+<hr>
+${resultHTML}
+`;
+}
+
+</script>
+
+</body>
+</html>
